@@ -1,1 +1,1 @@
-[Home](http://htmlpreview.github.io/?https://github.com/TabTabTab/QTheMusic/blob/master/QtheMusic/Wiki/Home.html)
+[Press for website](http://htmlpreview.github.io/?https://github.com/TabTabTab/QTheMusic/blob/master/QtheMusic/Wiki/Home.html)
